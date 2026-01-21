@@ -1,0 +1,35 @@
+# Build Artifacts
+build/
+bin/
+lib/
+*.pyd
+*.so
+*.dll
+*.dylib
+*.exe
+*.obj
+*.o
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

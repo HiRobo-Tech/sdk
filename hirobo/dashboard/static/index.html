@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HiROBO Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>HiROBO Simulator</h1>
+            <div id="connection-status" class="status disconnected">Disconnected</div>
+        </header>
+
+        <main>
+            <div class="panel control-panel">
+                <h2>Controls</h2>
+                <div class="control-group">
+                    <label>Target Position</label>
+                    <input type="range" id="target-slider" min="-100" max="100" value="0">
+                    <span id="target-value">0</span>
+                </div>
+                <div class="control-group">
+                    <button id="reset-btn">Reset Robot</button>
+                </div>
+                <div class="control-group">
+                    <button id="virtual-btn" class="action-btn">Virtual Button</button>
+                </div>
+            </div>
+
+            <div class="panel viz-panel">
+                <h2>Visualization</h2>
+                <canvas id="robot-canvas" width="400" height="200"></canvas>
+            </div>
+
+            <div class="panel chart-panel">
+                <h2>Telemetry</h2>
+                <div class="chart-container">
+                    <canvas id="telemetry-chart"></canvas>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
